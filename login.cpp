@@ -40,7 +40,7 @@ void Login::Push_on_Go()
 
     ui->labelWelcome->show();
 
-    QTimer::singleShot(700,this,[=](){
+    QTimer::singleShot(710,this,[=](){
         ui->labelName->setStyleSheet("color: white;");
         ui->labelName->show();
     });
